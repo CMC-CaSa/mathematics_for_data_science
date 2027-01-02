@@ -2,6 +2,10 @@
 
 Dépose ici tes travaux de l'année 2026/2027 : mathématiques, statistiques et Python.
 
+## Cours et TP
+
+- [M104 : Appliquer les mathématiques pour le traitement des données](M104/README.md) : cours, manuel et 9 TP à compléter
+
 ## Déposer ton travail
 
 1. Mets à jour ton fork avec le bouton **Sync fork**, puis crée une branche.
