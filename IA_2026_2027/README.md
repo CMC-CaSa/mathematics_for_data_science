@@ -4,7 +4,7 @@ Dépose ici tes travaux de l'année 2026/2027 : mathématiques, statistiques et 
 
 ## Cours et TP
 
-- [M104 : Appliquer les mathématiques pour le traitement des données](M104/README.md) : cours, manuel et 9 TP à compléter
+- [M104 : Appliquer les mathématiques pour le traitement des données](M104/README.md) : cours, manuel et 9 TP à compléter, avec corrigés
 
 ## Déposer ton travail
 

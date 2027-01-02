@@ -24,3 +24,7 @@ Aucun de ces fichiers n'est couvert par une licence de ce dépôt. Vérifié le 
 | `IA_2026_2027/M104/TP/donnees/voitures.csv` | R. Quinlan (1993), [Auto MPG](https://archive.ics.uci.edu/dataset/9/auto+mpg), UCI, doi:10.24432/C5859H | Reported: CC BY 4.0 | None found |
 | `IA_2026_2027/M104/TP/donnees/manchots.csv` | Gorman, Williams and Fraser (2014), [palmerpenguins](https://github.com/allisonhorst/palmerpenguins) | Confirmed: [CC0](https://creativecommons.org/share-your-work/public-domain/cc0/) | None (penguins) |
 | `IA_2026_2027/M104/TP/donnees/boites_jus.csv`, `segments_piston.csv` | D. C. Montgomery (1991), *Introduction to Statistical Quality Control*, distributed with the R package [qcc](https://github.com/cran/qcc) | Confirmed for the package: GPL (>= 2). Terms of the book's data: **Unknown** | None |
+
+The files in `IA_2026_2027/M104/Corriges/donnees/` are copies of those in `IA_2026_2027/M104/TP/donnees/`: same sources and terms.
+
+Les fichiers de `IA_2026_2027/M104/Corriges/donnees/` sont des copies de ceux de `IA_2026_2027/M104/TP/donnees/` : mêmes sources et mêmes conditions.
